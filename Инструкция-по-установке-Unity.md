@@ -3,3 +3,4 @@
 2. Нажимаем кнопку "Download Unity Hub"
 3. После скачивания дистрибутива Unity Hub, устанавливаем его.
 4. Запускаем Unity Hub и на главной странице программы открываем вкладку "Installs":
+![Unity Hub - Installs](https://drive.google.com/open?id=1p6i64MGoxt7wDcK5SOKMToVoeFWiC5qX)
