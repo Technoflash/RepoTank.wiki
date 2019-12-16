@@ -9,3 +9,5 @@
 3. Выбираем "Unity 2019.2.16f1" и нажимаем "NEXT"
 4. Выбираем необходимые модули для разработки: 
 [Modules to your install](https://drive.google.com/open?id=1v69pufSuDWUsMFzTxF1lAA7ROUJTX4Bb)
+5. Нажимаем "NEXT"
+6. Принимаем условия лицензионного соглашения нажатием кнопки "DONE", после этого программа Unity Hub скачает и установит выбранную версию
